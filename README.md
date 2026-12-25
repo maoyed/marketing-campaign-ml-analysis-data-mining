@@ -84,7 +84,7 @@ Working through this dataset end-to-end across a full semester provided practica
 
 Since all weekly coding milestones were executed in Google Colab, the screenshot below documents the chronological revision history from **October 13** through **December 2, 2026**:
 
-<img width="1344" height="756" alt="Google Colab Revision History" src="https://github.com/user-attachments/assets/24c436ab-1c8a-48af-8607-b83e2482f9ce" />
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/2ed15920-9c8b-4ee1-852f-d97b5bf6378e" />
 
 ---
 
