@@ -35,12 +35,13 @@ This project transforms raw customer records (`marketing_campaign.csv` — **2,2
 This repository preserves **two notebook files** alongside the final academic report available in **both Arabic and English**:
 
 ```text
-customer-spending-analysis_Data-mining/
+marketing-campaign-ml-analysis-data-mining/
+├── marketing_campaign.csv                  # Original dataset (2,240 raw / 2,215 cleaned records)
 ├── Marketing_Campaign_Report.pdf           # Final academic report — Arabic version (compiled with Typst)
 ├── Marketing_Campaign_Report_EN.pdf        # Final academic report — English version (compiled with Typst)
 ├── marketing_campaign_pro_explained.ipynb  # Final refined & explained Google Colab notebook
 ├── untitled1.ipynb                         # Earlier / working notebook version
-└── README.md                               # Full project documentation
+└── README.md                               # Full project documentation                              # Full project documentation
 ```
 
 > **📄 Available Report Editions:**
